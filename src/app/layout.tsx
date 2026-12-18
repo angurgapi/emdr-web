@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+  verification: {
+    google: "9rXuCnb4tgP8mRnjiMrF25zOWW23naKExBOcKRDYMLo",
+  },
 };
 export const viewport: Viewport = { colorScheme: "dark light" };
 
